@@ -1,0 +1,23 @@
+{
+  "account": "techreviewsbroficial",
+  "publish_at": "2027-01-02T07:00:00-03:00",
+  "format": "reel",
+  "cards": [
+    "video.mp4"
+  ],
+  "cover": "capa.jpg",
+  "caption": "Começa o ano com o celular seguro. 🔒\n\n1. Ativa a confirmação em duas etapas no WhatsApp e no e-mail. Mesmo com a sua senha, o golpista esbarra em outra trava.\n2. Atualiza o sistema e os apps. Muito golpe usa falha que a atualização já corrigiu.\n3. Revisa quem tem acesso à sua localização, câmera e microfone. App que não precisa, não tem.\n4. Baixa o limite do Pix noturno no app do banco. Se algo der errado, o estrago é menor.\n5. Faz backup das fotos. Celular a gente troca, foto de família não.\n\nNada disso custa um real.\n\nSalva esse post pra fazer com calma no fim de semana. E me diz: qual desses você ainda não fez?\n\n#segurancadigital #celular #dicas #tecnologia #privacidade",
+  "topic": "Checklist: 5 ajustes no celular pra começar o ano seguro",
+  "sources": [
+    "https://canaltech.com.br/apps/como-ativar-a-verificacao-em-duas-etapas-no-whatsapp/",
+    "https://cartilha.cert.br/guardiao/fasciculo-autenticacao-egc.pdf",
+    "https://cartilha.cert.br/guardiao/fasciculo-celulares-e-tablets-egc.pdf",
+    "https://support.google.com/googleplay/answer/9431959?hl=pt-BR",
+    "https://www.mercadopago.com.br/blog/limites-pix-por-horario-noite",
+    "https://cartilha.cert.br/guardiao/fasciculo-backup-egc.pdf"
+  ],
+  "status": "pendente",
+  "approved_by": "",
+  "notes": "Conferido em 01/01/2027. Reel de 37,6 s, 1080x1920, trilha e efeitos próprios já no vídeo, sem narração. Substitui o carrossel do mesmo horário. Pix noturno: R$ 1.000 (20h às 6h) é o padrão entre pessoas físicas e pode mudar se o cliente já ajustou. O caminho no WhatsApp pode variar conforme a versão.",
+  "category": "dica"
+}
