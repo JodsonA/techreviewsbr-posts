@@ -1,0 +1,24 @@
+{
+  "account": "techreviewsbroficial",
+  "publish_at": "2027-01-02T20:30:00-03:00",
+  "format": "carousel",
+  "category": "noticia",
+  "cards": [
+    "card1.png",
+    "card2.png",
+    "card3.png",
+    "card4.png",
+    "card5.png",
+    "card6.png"
+  ],
+  "caption": "Seu streaming vai ter que mostrar mais filme e série do Brasil. 📺\n\nA Lei do Streaming foi publicada em 29 de dezembro, com vetos do presidente Lula. Ela cria uma cota de obras brasileiras no catálogo de serviços como Netflix, Prime Video e HBO Max. Começa em 2%, em dezembro de 2027, e sobe todo ano até chegar a 10% em 2032. Metade tem que ser de produção independente.\n\nE não vale esconder. As obras nacionais precisam aparecer na página inicial, na busca e nas recomendações.\n\nTem também uma contribuição sobre a receita das empresas no Brasil: até 3% pros streamings e até 0,8% pra YouTube e TikTok. O dinheiro vai pro fundo que financia o audiovisual.\n\nVai ficar mais caro? A lei não mexe na mensalidade. Se a empresa vai repassar o custo, aí é decisão dela. A associação do setor reclamou dos vetos e fala em risco de perder títulos de fora. O Congresso ainda vai analisar esses vetos.\n\nPor enquanto, sua tela inicial continua igual.\n\nQual foi o último filme ou série brasileira que você viu?\n\n#streaming #netflix #cinemabrasileiro #series #tecnologia",
+  "topic": "Lei do Streaming: cota de obras brasileiras e contribuição das plataformas",
+  "sources": [
+    "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
+    "https://alemdatela.com/lei-do-streaming-e-sancionada-o-que-muda-com-a-cota-e-os-vetos/",
+    "https://agendadopoder.com.br/lula-sanciona-lei-do-streaming-com-vetos-veja-o-que-muda-nas-plataformas/"
+  ],
+  "status": "pendente",
+  "approved_by": "",
+  "notes": "Conferido em 02/01/2027 em três sites de notícia; o texto oficial da Lei 15.616/2026 no Diário Oficial não foi aberto. A publicação foi em 29/12/2026. As fontes não informam quando começa a cobrança da contribuição, então o post não diz. Os percentuais são tetos. Pode mudar: análise dos vetos no Congresso, regulamentação e anúncio de preço de alguma plataforma."
+}
