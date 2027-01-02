@@ -1,0 +1,24 @@
+{
+  "account": "techreviewsbroficial",
+  "publish_at": "2027-01-02T12:00:00-03:00",
+  "format": "carousel",
+  "category": "noticia",
+  "cards": [
+    "card1.png",
+    "card2.png",
+    "card3.png",
+    "card4.png",
+    "card5.png",
+    "card6.png"
+  ],
+  "caption": "Alguém ficou quase 4 meses fuçando dados de clientes do Zapier. 🔓\n\nO Zapier é aquele serviço que liga um app no outro: chegou e-mail, vira tarefa, vai pra planilha. Muita empresa usa. Em 31 de dezembro, ele contou que um invasor usou a conta de um funcionário pra consultar dados de clientes entre 30 de março e 27 de julho de 2026. A empresa só notou em 28 de dezembro.\n\nEntraram na consulta nomes, e-mails, senhas embaralhadas (o tal do hash), parte dos chamados de suporte e a configuração das automações. O Zapier ainda não disse quantos clientes foram afetados.\n\nO ponto mais chato: quem digitou senha ou chave de API direto numa etapa da automação deve tratar tudo como exposto. Pausar ou apagar a automação não resolve. Tem que trocar a chave e cancelar a antiga. Já pras contas ligadas pela conexão oficial dos apps, a empresa não viu sinal de vazamento.\n\nSenha colada em campo de texto é tipo chave embaixo do tapete. Funciona até alguém olhar.\n\nSua empresa usa alguma automação desse tipo?\n\n#segurancadigital #ti #tecnologia #automacao #zapier",
+  "topic": "Invasão no Zapier expôs dados de clientes e chaves digitadas nas automações",
+  "sources": [
+    "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-zapier-looker-breach-automation-config-sec/"
+  ],
+  "status": "pendente",
+  "approved_by": "",
+  "notes": "Conferido em 02/01/2027. O horário das 12:00 já tinha passado quando o post foi enviado: o Muse precisa perguntar ao Jodson o novo horário. A investigação do Zapier continua: antes de publicar, conferir no boletim se mudou o número de clientes afetados ou o alcance do vazamento."
+}
